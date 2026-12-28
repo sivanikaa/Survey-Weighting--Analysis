@@ -32,6 +32,21 @@ The objective is to understand sampling imbalance and apply statistical weights 
 - Unweighted result: 48.62%
 - Weighted result: 49.36%
 - Difference: +0.74 percentage points.
+## Results & Visualisation
 
+### Block-wise Survey Comparison
+The analysis compares survey response proportions with actual customer proportions across five blocks to identify sampling imbalances.
+
+### Weighted vs. Unweighted Results
+
+| Method | YES Percentage |
+|---|---:|
+| Unweighted | 48.62% |
+| Weighted | 49.36% |
+
+The weighted result increased by 0.74 percentage points after adjusting for differences in block representation.
+
+### Visualisations
+Screenshots of the block comparison and weighted versus unweighted results are included in this repository.
 ## Conclusion
 Applying survey weights helps correct the imbalance in respondent representation across blocks. The weighted result provides a more representative estimate of customer preferences based on the actual customer distribution.
