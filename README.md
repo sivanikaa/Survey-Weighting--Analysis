@@ -50,3 +50,7 @@ The weighted result increased by 0.74 percentage points after adjusting for diff
 Screenshots of the block comparison and weighted versus unweighted results are included in this repository.
 ## Conclusion
 Applying survey weights helps correct the imbalance in respondent representation across blocks. The weighted result provides a more representative estimate of customer preferences based on the actual customer distribution.
+## Project Screenshot
+
+### Weighted vs. Unweighted Results
+![Weighted Results](weighted_results.png)
