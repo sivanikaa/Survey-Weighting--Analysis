@@ -53,4 +53,4 @@ Applying survey weights helps correct the imbalance in respondent representation
 ## Project Screenshot
 
 ### Weighted vs. Unweighted Results
-![Weighted Results](weighted_results.png)
+
